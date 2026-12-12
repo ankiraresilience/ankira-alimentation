@@ -1,27 +1,8 @@
 VÉRIFICATIONS — 12 DÉCEMBRE 2026
+35 contrôles de parcours et de données + 9 contrôles hors connexion passent, sans erreur JavaScript dans Chromium automatisé.
+Contrôles : sections repliées ; effet collectif visible ; conservation du rattachement du nombre d’adhérents au formulaire ; présence d’un seul compteur dans chaque en-tête ; encarts descriptifs en fin de tableau de bord ; titres harmonisés ; suppression des trois anciens boutons ; indicateurs Plan 72 h mis à jour avec l’inventaire ; maintien des encarts après nouveau rendu ; navigation vers Mon Ankira depuis chacun des modules intégrés et depuis Eau autonome ; compteur commun ; regroupement d’un conseil et de sa copie push ; lecture/non-lecture entre onglets ; filtres ; progression locale d’un défi ; affichage sûr du texte reçu.
+Hors connexion : consultation de la rubrique commune, modification et conservation des états de lecture après rechargement ; section des gestes repliée ; trois tableaux de bord et compteurs intégrés accessibles ; chargement des PWA autonomes Alimentation et Plan 72 h.
+121 scripts intégrés et externes analysés sans erreur de syntaxe.
 
-20 tests de parcours et de données passent dans Chromium automatisé, sans erreur JavaScript :
-- six actions de préparation présentes ;
-- sauvegarde depuis Mon Ankira, lecture depuis Eau autonome ;
-- modification Eau répercutée dans Mon Ankira ;
-- calcul d’économie remonté à Mon Ankira ;
-- sélection identique non additionnée deux fois ;
-- désélection retirant le potentiel ;
-- ligne animaux et options de reprise supprimées de l’affichage ;
-- démarrage caméra depuis le module Alimentation intégré ;
-- arrêt et libération de la caméra en quittant le scanner ;
-- modes photo et dictée retirés ;
-- bouteille sans date inventée ;
-- un bip après une unité ajoutée ;
-- nouvelle présentation du même produit ajoutant une unité ;
-- code maintenu devant l’objectif dédoublonné ;
-- référence inconnue sans ajout ni bip de réussite ;
-- migration des rappels générés conservant les dates d’étiquette et rappels personnels ;
-- absence de durée inventée pour les principales catégories et stockages ;
-- rendu du module Plan 72 h.
-
-104 scripts, externes et intégrés, analysés sans erreur de syntaxe.
-Test complémentaire du service worker Mon Ankira : installation du cache V0.10.0, rechargement hors connexion, édition d’une action Eau et ouverture d’Alimentation hors connexion réussis.
-
-LIMITES DES TESTS
-La caméra automatisée fournit un flux vidéo simulé. Les recherches produits utilisent des réponses contrôlées pour tester le stock et le bip. Le démarrage caméra dans un cadre est vérifié réellement dans Chromium, mais l’autofocus, la lecture optique des codes-barres réels, le son audible, les autorisations et l’installation doivent encore être confirmés sur téléphone Android et iPhone après déploiement. Aucun déploiement GitHub n’a été réalisé dans cette livraison.
+PÉRIMÈTRE DES ESSAIS
+Les messages de test sont des données locales contrôlées représentant plusieurs modules. L’affichage mobile est simulé dans Chromium. Ces essais ne testent pas une nouvelle campagne d’envoi réel depuis le serveur, ni la réception d’un push sur Android ou iPhone. Les données réelles des utilisateurs ne sont pas modifiées par ces tests. Aucun déploiement GitHub n’a été réalisé dans cette livraison.
